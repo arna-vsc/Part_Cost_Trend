@@ -16,7 +16,7 @@ End-to-end automotive parts pricing, master catalog management, and price trend 
 
 \- `updater.py` — Updates the master parts database (`mgp\_master\_database.xlsx`) and tracks model/variant coverage
 
-\- `price\_history.py` — Logs and tracks historical price changes (`mgp\_price\_history.xlsx`)
+\- `price_history.py` — Logs and tracks historical price changes (`mgp\_price_history.xlsx`)
 
 \- `dashboard.py` — Interactive dashboard for exploring part cost trends and coverage
 
